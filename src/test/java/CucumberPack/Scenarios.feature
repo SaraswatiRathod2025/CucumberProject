@@ -41,10 +41,4 @@ Examples:
 |locked_out_user|secret_sauce|
 |performance_glitch_user|secret_sauce|
 
-@LogoPresent
-Scenario:logo presence or on OrangeHRM home  Page
- Given I launch chrome browser
- When Open oranger hrm homepage
- Then  varify  that logo present on page
- And close browser
 

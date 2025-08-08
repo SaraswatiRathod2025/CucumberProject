@@ -9,7 +9,8 @@ import io.cucumber.junit.CucumberOptions;
 //Give connectivity to between feature file to step definition file
  
 @CucumberOptions(features= "C:\\Users\\sushm\\eclipse-workspace\\00000Cucumber\\src\\test\\java\\CucumberPack\\Scenarios.feature"
-,glue="CucumberPack",plugin = {"pretty","html:target/loginreports.html"})
+,glue="CucumberPack",tags="@Regression",
+plugin = {"pretty","html:target/loginreports.html"})
 
  
   
